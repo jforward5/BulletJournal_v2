@@ -1,0 +1,9 @@
+title: "BulletJournal"
+description: "Your digital journaling companion — mood tracking, habit building, and beautiful handwritten journals on iOS."
+baseurl: "/BulletJournal_v2"
+url: "https://jforward5.github.io"
+theme: minima
+
+header_pages:
+  - privacy.md
+  - terms.md
